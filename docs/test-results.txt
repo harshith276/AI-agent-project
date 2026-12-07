@@ -1,0 +1,25 @@
+test_action_and_log_are_persisted_and_scoped (test_energy_agent.DatabaseTests.test_action_and_log_are_persisted_and_scoped) ... ok
+test_invalid_input (test_energy_agent.PlannerTests.test_invalid_input) ... ok
+test_no_action (test_energy_agent.PlannerTests.test_no_action) ... ok
+test_prefers_smallest_sufficient_reduction (test_energy_agent.PlannerTests.test_prefers_smallest_sufficient_reduction) ... ok
+test_priority (test_energy_agent.PlannerTests.test_priority) ... ok
+test_search_limit (test_energy_agent.PlannerTests.test_search_limit) ... ok
+test_selects_best_combination (test_energy_agent.PlannerTests.test_selects_best_combination) ... ok
+test_unauthorized_unreachable (test_energy_agent.PlannerTests.test_unauthorized_unreachable) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.028s
+
+OK
+
+test_autonomous_cycle_and_decision_persistence (test_api.APIIntegrationTests.test_autonomous_cycle_and_decision_persistence) ... ok
+test_complete_agent_flow (test_api.APIIntegrationTests.test_complete_agent_flow) ... ok
+test_explicit_permissions_and_settings (test_api.APIIntegrationTests.test_explicit_permissions_and_settings) ... ok
+test_onboarding_settings_and_crud (test_api.APIIntegrationTests.test_onboarding_settings_and_crud) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 11.039s
+
+OK
+
+PASS additive schema upgrade: existing appliance, account and legacy rule preserved; paused settings respected

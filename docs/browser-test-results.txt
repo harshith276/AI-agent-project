@@ -1,0 +1,9 @@
+PASS browser DOM: signup and sign-in, initial state
+PASS browser DOM: configured user devices, correct action and verification
+PASS browser DOM: adaptive load, heater off
+PASS browser DOM: unreachable goal reported
+PASS browser DOM: within limit no-op recorded
+PASS browser DOM: previous reasoning inspection
+PASS browser DOM: live mode, pause, sign out
+PASS no uncaught JavaScript exceptions in Agent Lab flow
+PASS SQLite integrity and foreign-key checks

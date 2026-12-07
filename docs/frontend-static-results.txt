@@ -1,0 +1,3 @@
+22 JS/JSX files parsed; 0 syntax errors
+Python syntax: 30 source/test files parsed without syntax errors.
+React runtime/production build not run: npm offline cache incomplete (ENOTCACHED).

@@ -1,0 +1,1 @@
+Final refinement: no new external-server smoke test executed. Authenticated API and WebSocket checks were performed via FastAPI TestClient; see test-results.txt.
